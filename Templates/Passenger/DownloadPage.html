@@ -1,0 +1,56 @@
+{%load static%}
+<html>
+<head>
+<style>
+    #main{
+    width:500px;
+    height:600px;
+    border:1px solid black;
+    background-image: url("{%static 'av.jpg'%}");
+
+    }
+
+</style>
+</head>
+<body>
+<center>
+    <div id="main">
+
+           <H1>BUS PASS</H1>
+        <hr>
+        <div id="m" style="height:80px;width:500px;border:none">
+        <h4 style="float:left;color:blue;"> <font color="red">Name: </font>{{request.session.name}}</h4><br>
+
+        <h4 style="float:left;color:blue;margin-left:40px;margin-top:5px;"> <font color="red">Age: </font>{{request.session.age}}</h4><br>
+
+
+ <h4 style="color:blue;"> <font color="red">Aadhar: </font>{{request.session.aadhar}}</h4><br>
+
+
+        </div>
+
+
+ <div id="m1" style="height:50px;width:500px;border:none">
+
+
+        <h4 style="float:right;color:blue;margin:16px;"> <font color="red">To Location: </font> {{to_loc}}</h4><br>
+     <h4 style="float:left;color:blue;margin:0px;"> <font color="red">From Location: </font>{{from_loc}}</h4><br>
+ </div>
+        <div id="m2" style="height:350px;width:500px;border:none">
+        <h4> <font color="red">Pass Type: </font> {{btype}}</h4><br>
+        <h4> <font color="red">Duration : </font> {{pduration}}</h4><br>
+
+        <h4> <font color="red">Amount: </font> {{amount}} Rs/-</h4><br>
+         <h4> <font color="red">From Date: </font> {{f_date}}</h4><br>
+          <h4> <font color="red">To Date: </font> {{t_date}}</h4><br>
+        <div>
+
+
+
+
+    </div>
+     <button onclick="window.print()">Download</button>
+</center>
+
+</body>
+</html>
